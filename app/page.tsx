@@ -6,7 +6,6 @@ export default function Home() {
       {/* Logo Header */}
       <div className="absolute top-8 left-8 flex items-center gap-3">
         <img src="/logo.png" alt="Logo" className="h-10" />
-        <span className="text-lg font-semibold text-gray-800">App Name</span>
       </div>
 
       {/* Login Card */}
@@ -45,8 +44,8 @@ export default function Home() {
             {/* Admin Login Link */}
             <div className="text-center text-sm text-gray-600">
               Or login as{' '}
-              <a 
-                href="/admin-login" 
+              <a
+                href="/admin-login"
                 className="text-gray-800 underline hover:text-gray-950 font-medium"
               >
                 Admin

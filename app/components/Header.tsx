@@ -13,7 +13,6 @@ export default function Header({ title = "App Name", user }: { title?: string; u
                 <div className="flex items-center gap-6">
                     <div className="flex items-center gap-2">
                         <img src="/logo.png" alt="Logo" className="h-10" />
-                        <span className="text-lg font-semibold text-gray-800">{title}</span>
                     </div>
 
                     <div className="relative hidden md:block">
